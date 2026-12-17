@@ -7,7 +7,7 @@ on:
       node-build-version:
         description: 'The version of node used in the build'
         required: false
-        default: '20'
+        default: '24'
         type: string
       prebuild-command:
         description: 'Command to run before the build step'

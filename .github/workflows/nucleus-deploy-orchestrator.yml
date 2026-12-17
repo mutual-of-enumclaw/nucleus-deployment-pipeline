@@ -6,7 +6,7 @@ on:
       node-build-version:
         description: 'The version of node used in the build'
         required: false
-        default: '14'
+        default: '24'
         type: string
       region:
         description: 'AWS Region'
