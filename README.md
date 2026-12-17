@@ -17,7 +17,7 @@ jobs:
   build-and-deploy:
     uses: mutual-of-enumclaw/nucleus-deployment-pipeline/.github/workflows/nucleus-build-and-deploy-sam-stack.yml@main
     with:
-      node-build-version: '20'
+      node-build-version: '24'
     secrets: inherit
 ```
 

@@ -66,7 +66,7 @@ logger.log('Message', LogType.INFO); // or LogType.ERROR, LogType.DEBUG
 ## Key Files & Patterns
 
 ### Workflow Inputs
-- `node-build-version`: Node.js version (default: '20')
+- `node-build-version`: Node.js version (default: '24')
 - `prebuild-command`: Optional pre-build step
 - `build-aws-access-key-id-name`: Build-time AWS credentials
 
