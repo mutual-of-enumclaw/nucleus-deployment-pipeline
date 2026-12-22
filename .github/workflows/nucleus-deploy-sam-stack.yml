@@ -101,15 +101,19 @@ jobs:
       run: npm run deploy -- --config-env ${{ inputs.environment_name }}
 
     - name: Archive npm logs
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       if:  ${{ always() && inputs.archive_logs == 'true' }}
       with:
-        name: npm-logs
+        name: npm-logs-${{ inputs.environment_name }}
         path: /home/runner/.npm/_logs
+        include-hidden-files: true
+        overwrite: true
 
     - name: Archive build directory
-      uses: actions/upload-artifact@v3
+      uses: actions/upload-artifact@v4
       if:  ${{ always() && inputs.archive_build == 'true' }}
       with:
-        name: build-artifacts
+        name: build-artifacts-${{ inputs.environment_name }}
         path: .build/
+        include-hidden-files: true
+        overwrite: true
